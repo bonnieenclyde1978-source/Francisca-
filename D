@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bonnie & Clyde Bushcraft</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <video autoplay muted loop>
+    <source src="https://www.videvo.net/videvo_files/converted/2017_12/preview/171210_B_021_Woods_1080p.mp447429.mp4" type="video/mp4">
+  </video>
+  <div class="header-content">
+    <h1>Bonnie & Clyde Bushcraft</h1>
+    <p>Survivalartikelen & Workshops in de natuur</p>
+  </div>
+</header>
+
+<nav>
+  <a href="#producten">Artikelen</a>
+  <a href="#workshops">Workshops</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="producten" class="parallax">
+  <h2>Onze Survivalartikelen</h2>
+  <div class="products">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1601297130029-5b27c6a9f420?auto=format&fit=crop&w=500&q=80" alt="Survivalmes">
+      <h3>Survivalmes</h3>
+      <p>Stevig en betrouwbaar mes voor alle survivaltochten.</p>
+      <p><strong>€29,99</strong></p>
+      <button class="add-to-cart" data-name="Survivalmes" data-price="29.99">Toevoegen</button>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1590487985612-7f92a0c3f0b1?auto=format&fit=crop&w=500&q=80" alt="Outdoor Rugzak">
+      <h3>Outdoor Rugzak</h3>
+      <p>Ruime rugzak voor al je avonturen in de natuur.</p>
+      <p><strong>€49,99</strong></p>
+      <button class="add-to-cart" data-name="Outdoor Rugzak" data-price="49.99">Toevoegen</button>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1569085361265-f071f1be682c?auto=format&fit=crop&w=500&q=80" alt="Kampeertent">
+      <h3>Kampeertent</h3>
+      <p>Lichtgewicht tent voor 2 personen.</p>
+      <p><strong>€79,99</strong></p>
+      <button class="add-to-cart" data-name="Kampeertent" data-price="79.99">Toevoegen</button>
+    </div>
+  </div>
+
+  <div id="cart">
+    <h3>Winkelmandje</h3>
+    <ul id="cart-items"></ul>
+    <p><strong>Totaal: €<span id="total">0.00</span></strong></p>
+    <div id="paypal-button-container"></div>
+  </div>
+</section>
+
+<section id="workshops" class="parallax">
+  <h2>Workshops</h2>
+  <div class="workshops">
+    <div class="workshop">
+      <img src="https://images.unsplash.com/photo-1555892070-93f5d5a6c2d4?auto=format&fit=crop&w=500&q=80" alt="Vuur maken">
+      <h3>Vuur maken & Shelter bouwen</h3>
+      <p>Leer veilig vuur maken en een schuilplaats bouwen in het bos.</p>
+      <form class="register" onsubmit="registerWorkshop(event,'Vuur maken & Shelter')">
+        <input type="text" placeholder="Naam" required>
+        <input type="email" placeholder="Email" required>
+        <button type="submit">Inschrijven</button>
+      </form>
+    </div>
+    <div class="workshop">
+      <img src="https://images.unsplash.com/photo-1602335257246-539301a2d0a1?auto=format&fit=crop&w=500&q=80" alt="Overleven">
+      <h3>Survival overlevingstechnieken</h3>
+      <p>Essentiële survivalvaardigheden voor een dag in de wildernis.</p>
+      <form class="register" onsubmit="registerWorkshop(event,'Survival overleving')">
+        <input type="text" placeholder="Naam" required>
+        <input type="email" placeholder="Email" required>
+        <button type="submit">Inschrijven</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <form>
+    <input type="text" placeholder="Naam" required>
+    <input type="email" placeholder="Email" required>
+    <textarea rows="5" placeholder="Bericht" required></textarea>
+    <button type="submit">Verstuur</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2025 Bonnie & Clyde Bushcraft | Alle rechten voorbehouden</p>
+</footer>
+
+<script src="https://www.paypal.com/sdk/js?client-id=YOUR_CLIENT_ID&currency=EUR"></script>
+<script src="main.js"></script>
+</body>
+</html>
